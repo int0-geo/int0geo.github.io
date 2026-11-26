@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>인투지오 · 걸어서 지리속으로</title>
+<meta name="description" content="동국대학교 지리교육과 답사 모임 인투지오(INTOGEO). 2022년부터 걸어서 지리속으로.">
+<meta property="og:title" content="인투지오 · 걸어서 지리속으로">
+<meta property="og:description" content="교과서 밖 지리는, 걸어서 배웁니다. 동국대 지리교육과 답사 모임 · SINCE 2022">
+<meta property="og:image" content="assets/intro_poster.jpg">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Gowun+Batang:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1F2A44; --paper:#F3EAD3; --line:#E2D6BA; --ink:#14161B;
+    --blue:#2F6FD6; --green:#4FAF4A; --orange:#F28A1E; --muted:#6B6355;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{
+    font-family:"Noto Sans KR",system-ui,sans-serif; color:var(--ink); line-height:1.7;
+    background:var(--paper);
+    background-image:repeating-linear-gradient(to bottom, transparent 0 31px, var(--line) 31px 32px);
+  }
+  a{color:var(--blue)}
+  .wrap{max-width:620px; margin:0 auto; padding:0 20px}
+  header{display:flex; align-items:center; gap:12px; padding:18px 0}
+  header img{width:44px; height:44px}
+  header .name{font-weight:900; letter-spacing:.12em; color:var(--navy)}
+  header .sub{font-size:13px; color:var(--muted)}
+  .video{margin:0 -20px; background:var(--navy)}
+  .video video{display:block; width:100%; height:auto}
+  section{padding:44px 0 8px}
+  .eyebrow{font-size:13px; font-weight:700; letter-spacing:.2em; color:var(--orange)}
+  h1{font-family:"Gowun Batang",serif; font-size:clamp(28px,7vw,38px); line-height:1.3; margin:.3em 0 .5em; color:var(--navy); word-break:keep-all}
+  h2{font-size:22px; font-weight:900; margin:.2em 0 .8em; color:var(--navy)}
+  p{margin:0 0 1em; word-break:keep-all}
+  .lead{font-size:17px}
+  .tags{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+  .tags span{font-size:13px; font-weight:500; padding:4px 12px; border-radius:999px; background:#fff; border:1px solid var(--line); color:var(--navy)}
+  .passport{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px}
+  .stamp{display:flex; flex-direction:column; align-items:center; gap:6px; padding:16px 10px 14px; background:#FBF6EA; border:1px dashed #CDBF9C; border-radius:12px; text-decoration:none; color:var(--ink); min-height:44px}
+  .stamp img{width:100%; max-width:170px; height:110px; object-fit:contain}
+  .stamp strong{font-size:15px}
+  .stamp small{font-size:12px; color:var(--muted)}
+  .stamp:hover,.stamp:focus-visible{background:#fff; outline:2px solid var(--blue); outline-offset:2px}
+  .members{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; text-align:center}
+  .members img{width:100%; max-width:96px; height:auto}
+  .members strong{display:block; font-size:15px}
+  .contact{display:flex; flex-direction:column; gap:12px}
+  .btn{display:flex; align-items:center; justify-content:center; gap:10px; min-height:52px; padding:12px 18px; border-radius:12px; font-weight:700; font-size:16px; text-decoration:none}
+  .btn.primary{background:var(--navy); color:#fff}
+  .btn.secondary{background:#fff; color:var(--navy); border:2px solid var(--navy)}
+  .btn:focus-visible{outline:3px solid var(--orange); outline-offset:2px}
+  footer{padding:48px 0 40px; text-align:center; font-size:13px; color:var(--muted)}
+  footer img{width:120px; height:120px; display:block; margin:0 auto 10px}
+  @media (max-width:420px){ .members{grid-template-columns:repeat(2,minmax(0,1fr)); row-gap:18px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="assets/logo.png" alt="인투지오 도장 로고">
+    <div><div class="name">INTOGEO</div><div class="sub">걸어서 지리속으로 · SINCE 2022</div></div>
+  </header>
+
+  <div class="video">
+    <video src="assets/intro.mp4" poster="assets/intro_poster.jpg" autoplay muted loop playsinline aria-label="인투지오 네 명이 전국을 돌며 도장을 모으는 인트로 영상"></video>
+  </div>
+
+  <section aria-labelledby="about">
+    <div class="eyebrow">ABOUT</div>
+    <h1 id="about">교과서 밖 지리는,<br>걸어서 배웁니다.</h1>
+    <p class="lead">동국대학교 지리교육과 네 명이 2022년부터 배낭 메고 전국을 걷고 있어요. 지도 위 이름으로만 알던 곳을 직접 밟고, 보고, 기록합니다.</p>
+    <div class="tags"><span>#답사</span><span>#지리교육</span><span>#걸어서지리속으로</span><span>#동국대</span></div>
+  </section>
+
+  <section aria-labelledby="passport">
+    <div class="eyebrow">FIELD PASSPORT</div>
+    <h2 id="passport">우리가 찍은 답사 도장</h2>
+    <div class="passport">
+      <a class="stamp" href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE3OTQ2NTc1MTA1MDg5NDA2" target="_blank" rel="noopener"><img src="assets/stamp_jeju.png" alt=""><strong>걸어서 제주속으로</strong><small>하이라이트 보기</small></a>
+      <a class="stamp" href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE3OTQ2NjA5NTU0MTgwMDcx" target="_blank" rel="noopener"><img src="assets/stamp_chuncheon.png" alt=""><strong>걸어서 춘천속으로</strong><small>하이라이트 보기</small></a>
+      <a class="stamp" href="https://www.instagram.com/int0_geo/" target="_blank" rel="noopener"><img src="assets/stamp_busan.png" alt=""><strong>걸어서 부산속으로</strong><small>인스타에서 보기</small></a>
+      <a class="stamp" href="https://www.instagram.com/int0_geo/" target="_blank" rel="noopener"><img src="assets/stamp_yongin.png" alt=""><strong>걸어서 용인속으로</strong><small>인스타에서 보기</small></a>
+      <a class="stamp" href="https://www.instagram.com/int0_geo/" target="_blank" rel="noopener"><img src="assets/stamp_dobong.png" alt=""><strong>걸어서 도봉속으로</strong><small>인스타에서 보기</small></a>
+      <a class="stamp" href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE3OTkxMjU5NDc4Njg0ODcw" target="_blank" rel="noopener"><img src="assets/stamp_jeju2.png" alt=""><strong>다시 제주속으로</strong><small>하이라이트 보기</small></a>
+    </div>
+  </section>
+
+  <section aria-labelledby="crew">
+    <div class="eyebrow">CREW</div>
+    <h2 id="crew">함께 걷는 사람들</h2>
+    <div class="members">
+      <div><img src="assets/member1.png" alt=""><strong>박정빈</strong></div>
+      <div><img src="assets/member2.png" alt=""><strong>허승원</strong></div>
+      <div><img src="assets/member3.png" alt=""><strong>박성하</strong></div>
+      <div><img src="assets/member4.png" alt=""><strong>최지명</strong></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="contact">
+    <div class="eyebrow">CONTACT</div>
+    <h2 id="contact">답사지 추천받아요</h2>
+    <p>같이 걷고 싶은 곳, 꼭 가 봐야 할 동네가 있다면 알려 주세요.</p>
+    <div class="contact">
+      <a class="btn primary" href="https://www.instagram.com/int0_geo/" target="_blank" rel="noopener">인스타그램 @int0_geo</a>
+      <a class="btn secondary" href="tel:01022101577">문의 010-2210-1577</a>
+    </div>
+  </section>
+
+  <footer>
+    <img src="assets/logo.png" alt="">
+    INTOGEO · 동국대학교 지리교육과 답사 모임<br>FIELD TRIP CLUB · SINCE 2022
+  </footer>
+</div>
+</body>
+</html>
