@@ -66,4 +66,4 @@
   window.addEventListener('load', hints); window.addEventListener('resize', hints);
   document.querySelectorAll('.row img').forEach(function(i){ i.addEventListener('load', hints); });
 })();
-</script></body></html>
+</script><script>/*img-retry*/document.querySelectorAll('img').forEach(function(i){i.addEventListener('error',function(){if(i.dataset.r)return;i.dataset.r=1;setTimeout(function(){i.src=i.src.split('?')[0]+'?r='+Date.now();},800);});});</script></body></html>

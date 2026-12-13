@@ -64,4 +64,4 @@
 <script>
 (function(){var el=document.getElementById('clock');if(!el)return;function t(){try{el.textContent=new Date().toLocaleTimeString('ko-KR',{timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit'})}catch(e){}}t();setInterval(t,30000)})();
 </script>
-</body></html>
+<script>/*img-retry*/document.querySelectorAll('img').forEach(function(i){i.addEventListener('error',function(){if(i.dataset.r)return;i.dataset.r=1;setTimeout(function(){i.src=i.src.split('?')[0]+'?r='+Date.now();},800);});});</script></body></html>
