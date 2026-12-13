@@ -49,4 +49,22 @@
 <script>
 (function(){var el=document.getElementById('clock');if(!el)return;function t(){try{el.textContent=new Date().toLocaleTimeString('ko-KR',{timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit'})}catch(e){}}t();setInterval(t,30000)})();
 </script>
-</body></html>
+<!--no-crop-js--><script>
+(function(){
+  document.querySelectorAll('.row video').forEach(function(v){
+    function fit(){ if(v.videoWidth){ v.style.aspectRatio = v.videoWidth+' / '+v.videoHeight; } }
+    v.addEventListener('loadedmetadata', fit); fit();
+    var p = v.play && v.play(); if (p && p.catch) p.catch(function(){});
+  });
+  function hints(){
+    document.querySelectorAll('.row.pair,.row.trio,.row.mosaic').forEach(function(r){
+      var h = r.nextElementSibling && r.nextElementSibling.classList.contains('swipe') ? r.nextElementSibling : null;
+      var over = r.scrollWidth > r.clientWidth + 4;
+      if (over && !h){ h=document.createElement('p'); h.className='swipe'; h.textContent='→ 옆으로 넘겨 보세요'; r.after(h); }
+      if (!over && h){ h.remove(); }
+    });
+  }
+  window.addEventListener('load', hints); window.addEventListener('resize', hints);
+  document.querySelectorAll('.row img').forEach(function(i){ i.addEventListener('load', hints); });
+})();
+</script></body></html>

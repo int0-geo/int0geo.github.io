@@ -167,3 +167,21 @@ p{word-break:keep-all}
 .linekey i.o{background:#F28A1E;border-color:#F28A1E}
 .mosaic figure:nth-child(n+5){transform:none}
 @media (max-width:820px){.line.l9{grid-template-columns:1fr}}
+
+/* ---- no-crop strips (v4) ---- */
+.full img{max-height:88vh;width:auto;max-width:100%;height:auto;object-fit:contain;margin:0 auto}
+.side img{aspect-ratio:auto;height:auto}
+.row.pair,.row.trio,.row.mosaic{display:flex;gap:14px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;align-items:flex-start;padding-bottom:10px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.row.pair>figure,.row.trio>figure,.row.mosaic>figure{flex:0 0 auto;width:min-content;scroll-snap-align:start;transform:none}
+.row.pair img,.row.pair video{height:min(62vh,540px);width:auto;max-width:none;aspect-ratio:auto;object-fit:contain}
+.row.trio img{height:min(50vh,420px);width:auto;max-width:none;aspect-ratio:auto;object-fit:contain}
+.row.mosaic img{height:min(34vh,250px);width:auto;max-width:none;aspect-ratio:auto;object-fit:contain}
+.row .vid video{aspect-ratio:9/16;width:auto;background:#000}
+.row.full .vid video{width:100%;height:auto;aspect-ratio:16/9}
+.row figcaption{width:100%}
+.swipe{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--soft);margin:-18px 0 22px}
+@media (max-width:820px){
+  .row.pair img,.row.pair video{height:58vh}
+  .row.trio img{height:46vh}
+  .row.mosaic img{height:30vh}
+}

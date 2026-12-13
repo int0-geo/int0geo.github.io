@@ -30,7 +30,7 @@
   </section>
   <div class="sec-head"><h2>답사 야장</h2><span class="note">당일치기</span></div>
   <table class="log"><tbody><tr><th scope="row">날짜</th><td>2023. 5. 26 (당일)</td></tr><tr><th scope="row">인원</th><td>4명</td></tr><tr><th scope="row">답사지</th><td>에버랜드</td></tr></tbody></table>
-  <section class="day" id="day1" aria-labelledby="day1h"><header class="dayhead"><span class="dayno">1일차</span><span class="daydate">2023. 5. 26 (금)</span><h2 id="day1h" class="daytitle">에버랜드</h2></header><div class="row pair"><figure class=""><img src="assets/yongin/y01.jpg" alt="용인 답사 사진" loading="lazy"></figure><figure class=""><img src="assets/yongin/y02.jpg" alt="용인 답사 사진" loading="lazy"></figure></div><div class="row pair"><figure class=""><img src="assets/yongin/y04.jpg" alt="용인 답사 사진" loading="lazy"></figure><figure class="vid portrait"><video src="assets/yongin/seal.mp4" poster="assets/yongin/seal.jpg" muted loop playsinline controls preload="none" aria-label="물범 영상"></video><figcaption>물범</figcaption></figure></div><div class="row pair"><figure class=""><img src="assets/yongin/y05.jpg" alt="용인 답사 사진" loading="lazy"></figure><figure class="vid portrait"><video src="assets/yongin/doublerock.mp4" poster="assets/yongin/doublerock.jpg" muted loop playsinline controls preload="none" aria-label="더블락스핀 영상"></video><figcaption>더블락스핀</figcaption></figure></div><div class="row trio"><figure class=""><img src="assets/yongin/y03.jpg" alt="용인 답사 사진" loading="lazy"></figure><figure class=""><img src="assets/yongin/y06.jpg" alt="용인 답사 사진" loading="lazy"></figure><figure class=""><img src="assets/yongin/y08.jpg" alt="용인 답사 사진" loading="lazy"></figure></div><div class="row pair"><figure class=""><img src="assets/yongin/y07.jpg" alt="용인 답사 사진" loading="lazy"></figure><figure class=""><img src="assets/yongin/y09.jpg" alt="용인 답사 사진" loading="lazy"></figure></div><div class="row trio"><figure class=""><img src="assets/yongin/y10.jpg" alt="용인 답사 사진" loading="lazy"></figure><figure class=""><img src="assets/yongin/y11.jpg" alt="용인 답사 사진" loading="lazy"></figure><figure class=""><img src="assets/yongin/y12.jpg" alt="용인 답사 사진" loading="lazy"></figure></div><div class="row full"><figure class=""><img src="assets/yongin/y14.jpg" alt="용인 답사 사진" loading="lazy"></figure></div></section>
+  <section class="day" id="day1" aria-labelledby="day1h"><header class="dayhead"><span class="dayno">1일차</span><span class="daydate">2023. 5. 26 (금)</span><h2 id="day1h" class="daytitle">에버랜드</h2></header><div class="row pair"><figure class=""><img src="assets/yongin/y01.jpg" alt="용인 답사 사진" loading="lazy"></figure><figure class=""><img src="assets/yongin/y02.jpg" alt="용인 답사 사진" loading="lazy"></figure></div><div class="row pair"><figure class=""><img src="assets/yongin/y04.jpg" alt="용인 답사 사진" loading="lazy"></figure><figure class="vid portrait"><video src="assets/yongin/seal.mp4" poster="assets/yongin/seal.jpg" autoplay muted loop playsinline preload="metadata" aria-label="물범 영상"></video><figcaption>물범</figcaption></figure></div><div class="row pair"><figure class=""><img src="assets/yongin/y05.jpg" alt="용인 답사 사진" loading="lazy"></figure><figure class="vid portrait"><video src="assets/yongin/doublerock.mp4" poster="assets/yongin/doublerock.jpg" autoplay muted loop playsinline preload="metadata" aria-label="더블락스핀 영상"></video><figcaption>더블락스핀</figcaption></figure></div><div class="row trio"><figure class=""><img src="assets/yongin/y03.jpg" alt="용인 답사 사진" loading="lazy"></figure><figure class=""><img src="assets/yongin/y06.jpg" alt="용인 답사 사진" loading="lazy"></figure><figure class=""><img src="assets/yongin/y08.jpg" alt="용인 답사 사진" loading="lazy"></figure></div><div class="row pair"><figure class=""><img src="assets/yongin/y07.jpg" alt="용인 답사 사진" loading="lazy"></figure><figure class=""><img src="assets/yongin/y09.jpg" alt="용인 답사 사진" loading="lazy"></figure></div><div class="row trio"><figure class=""><img src="assets/yongin/y10.jpg" alt="용인 답사 사진" loading="lazy"></figure><figure class=""><img src="assets/yongin/y11.jpg" alt="용인 답사 사진" loading="lazy"></figure><figure class=""><img src="assets/yongin/y12.jpg" alt="용인 답사 사진" loading="lazy"></figure></div><div class="row full"><figure class=""><img src="assets/yongin/y14.jpg" alt="용인 답사 사진" loading="lazy"></figure></div></section>
   <div class="nextstamp"><a href="busan.html">← 이전 도장: 부산</a><a href="jeju-again.html">다음 도장: 다시 제주 →</a></div>
 </div>
 </main><footer class="foot" id="contact">
@@ -48,4 +48,22 @@
 <script>
 (function(){var el=document.getElementById('clock');if(!el)return;function t(){try{el.textContent=new Date().toLocaleTimeString('ko-KR',{timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit'})}catch(e){}}t();setInterval(t,30000)})();
 </script>
-</body></html>
+<!--no-crop-js--><script>
+(function(){
+  document.querySelectorAll('.row video').forEach(function(v){
+    function fit(){ if(v.videoWidth){ v.style.aspectRatio = v.videoWidth+' / '+v.videoHeight; } }
+    v.addEventListener('loadedmetadata', fit); fit();
+    var p = v.play && v.play(); if (p && p.catch) p.catch(function(){});
+  });
+  function hints(){
+    document.querySelectorAll('.row.pair,.row.trio,.row.mosaic').forEach(function(r){
+      var h = r.nextElementSibling && r.nextElementSibling.classList.contains('swipe') ? r.nextElementSibling : null;
+      var over = r.scrollWidth > r.clientWidth + 4;
+      if (over && !h){ h=document.createElement('p'); h.className='swipe'; h.textContent='→ 옆으로 넘겨 보세요'; r.after(h); }
+      if (!over && h){ h.remove(); }
+    });
+  }
+  window.addEventListener('load', hints); window.addEventListener('resize', hints);
+  document.querySelectorAll('.row img').forEach(function(i){ i.addEventListener('load', hints); });
+})();
+</script></body></html>
