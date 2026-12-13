@@ -49,7 +49,7 @@
 <script>
 (function(){var el=document.getElementById('clock');if(!el)return;function t(){try{el.textContent=new Date().toLocaleTimeString('ko-KR',{timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit'})}catch(e){}}t();setInterval(t,30000)})();
 </script>
-<!--no-crop-js--><script>
+<script src="slides.js"></script><!--no-crop-js--><script>
 (function(){
   document.querySelectorAll('.row video').forEach(function(v){
     function fit(){ if(v.videoWidth){ v.style.aspectRatio = v.videoWidth+' / '+v.videoHeight; } }

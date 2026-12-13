@@ -195,3 +195,17 @@ h1,h2,h3,.script,.daytitle,.prologue,.nextstamp a{text-wrap:balance}
 .crew .face{width:100%;max-width:180px;aspect-ratio:1/1;object-fit:cover;border-radius:50%;display:block;margin:0 auto;border:1.6px solid var(--ink)}
 .crew .role{display:block;font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--soft);margin-top:12px;letter-spacing:.08em}
 .crew .role+strong{margin-top:2px}
+
+/* ---- auto slides (v6) ---- */
+.slides{margin:0 0 14px}
+.slides .stage{position:relative;width:100%;height:min(70vh,620px);background:#F1ECE1;overflow:hidden;cursor:pointer;transition:height .3s ease}
+.slides .slide{position:absolute;inset:0;margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;transition:opacity .8s ease;width:auto!important;transform:none!important}
+.slides .slide.on{opacity:1;z-index:1}
+.slides .slide img,.slides .slide video{max-width:100%;max-height:100%;width:auto!important;height:auto!important;object-fit:contain!important;aspect-ratio:auto!important;display:block;background:none}
+.slides .slide figcaption{position:absolute;left:12px;bottom:12px;margin:0;width:auto;max-width:calc(100% - 24px);background:rgba(251,249,244,.92);padding:4px 10px;font-size:13px;color:var(--ink)}
+.slides .dots{display:flex;justify-content:center;gap:6px;padding:10px 0 0}
+.slides .dots button{width:24px;height:24px;border:0;background:none;padding:0;cursor:pointer;position:relative}
+.slides .dots button:before{content:"";position:absolute;left:8px;top:8px;width:8px;height:8px;border-radius:50%;background:#CFC7B8;transition:background .3s}
+.slides .dots button[aria-current="true"]:before{background:var(--ink)}
+.slides + .cap{margin-top:2px}
+@media (prefers-reduced-motion: reduce){.slides .slide{transition:none}}
