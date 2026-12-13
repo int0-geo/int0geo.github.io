@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div id="splash"><video src="assets/intro_v.mp4" poster="assets/intro_v_poster.jpg" muted autoplay playsinline preload="auto" aria-label="인투지오 로고 영상: 네 사람이 여섯 곳의 답사 도장을 모으는 애니메이션"></video><button type="button" class="skip">건너뛰기</button></div>
+<div id="splash"><video muted playsinline preload="auto" aria-label="인투지오 로고 영상: 네 사람이 여섯 곳의 답사 도장을 모으는 애니메이션"></video><button type="button" class="skip">건너뛰기</button></div>
 <script>
 (function(){
   var sp=document.getElementById('splash'); if(!sp) return;
@@ -24,12 +24,17 @@
   try{ sessionStorage.setItem('int0geo_splash','1'); }catch(e){}
   document.documentElement.classList.add('splashing');
   var v=sp.querySelector('video'), done=false;
+  var wide=window.innerWidth>window.innerHeight;
+  v.poster=wide?'assets/intro_poster.jpg':'assets/intro_v_poster.jpg';
+  v.src=wide?'assets/intro.mp4':'assets/intro_v.mp4';
+  v.addEventListener('loadedmetadata',function(){ v.playbackRate=1.6; });
+  v.playbackRate=1.6;
   function close(){ if(done) return; done=true; sp.classList.add('out'); document.documentElement.classList.remove('splashing'); setTimeout(function(){ sp.remove(); },700); }
   v.addEventListener('ended', function(){ setTimeout(close, 250); });
   v.addEventListener('error', close);
   sp.querySelector('.skip').addEventListener('click', close);
   var p=v.play&&v.play(); if(p&&p.catch) p.catch(close);
-  setTimeout(close, 12000);
+  setTimeout(close, 8000);
 })();
 </script>
 
