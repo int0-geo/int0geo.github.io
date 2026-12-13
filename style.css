@@ -185,3 +185,8 @@ p{word-break:keep-all}
   .row.trio img{height:46vh}
   .row.mosaic img{height:30vh}
 }
+
+/* ---- natural line breaks (v5) ---- */
+html{word-break:keep-all;overflow-wrap:break-word;line-break:strict}
+p,figcaption,td,li,.cap,.note{text-wrap:pretty}
+h1,h2,h3,.script,.daytitle,.prologue,.nextstamp a{text-wrap:balance}
